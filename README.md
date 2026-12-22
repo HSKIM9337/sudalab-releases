@@ -12,6 +12,7 @@
   - OpenAI Codex CLI (`codex`)
   - Antigravity CLI (`agy`)
   - GitHub Copilot CLI (`copilot`)
+  - Grok CLI (`grok`, 시험 지원)
 
 수다랩은 무료이지만, 각 CLI의 구독료와 사용 한도는 별도입니다.
 
@@ -44,4 +45,4 @@ Get-FileHash "$HOME\Downloads\SudaLab.<버전>.exe" -Algorithm SHA256
 
 ---
 
-수다랩은 개인이 만든 독립 프로그램이며 Anthropic, OpenAI, Google, GitHub와 제휴 관계가 없습니다.
+수다랩은 개인이 만든 독립 프로그램이며 Anthropic, OpenAI, Google, GitHub, xAI와 제휴 관계가 없습니다.
